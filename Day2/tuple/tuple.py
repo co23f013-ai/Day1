@@ -1,0 +1,30 @@
+# mytuple = ("prashant", "Ashish", "Rahul","sandip","komal","ankush","rajesh",23,3.15,77,"sandip")  
+# print(mytuple)  
+# print(type(mytuple))  
+
+# # mytuple[2]="sunil"  
+# # print(mytuple) 
+
+# init_tuple=()
+# print(init_tuple.__len__())
+# empty tuple returns zero
+
+# init_tuple_a='a','b'
+# init_tuple_b=('a','b')
+# # print(id(init_tuple_a))
+# # print(id(init_tuple_b))
+# print(init_tuple_a==init_tuple_b)
+
+# init_tuple_a='1','2'
+# init_tuple_b=('3','4')
+# print(init_tuple_a+init_tuple_b)
+
+# init_tuple=("python",)*3
+# print(type(init_tuple))
+
+# init_tuple=(1,)*3
+# init_tuple[0]=2
+# print(init_tuple)
+
+# init_tuple=((1,2),)*7
+# print(len(init_tuple[3:8]))
